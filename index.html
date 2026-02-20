@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 20/02</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Honk:MORF@15&display=swap" rel="stylesheet">
+
+    <script>
+        function numeros(){
+            var num =+ prompt("Digite um numero:")
+
+        switch(num){
+
+            case 1:
+              document.getElementById("um").innerHTML ="<img src='manoel.gif'>";  
+            break
+            case 2:
+              document.getElementById("dois").innerHTML ="<img src='luccas.gif'>";   
+            break
+            case 3:
+              document.getElementById("tres").innerHTML ="<img src='berti-sarrando-bruno-berti-sarrando.gif'>";   
+            break
+            case 4:
+              document.getElementById("quatro").innerHTML ="<img src='coreano-coredasantigas.gif'>";   
+            break
+            case 5:
+              document.getElementById("cinco").innerHTML ="<img src='ednaldo-pereira-ednaldo.gif'>";   
+            break
+            case 6:
+              document.getElementById("seis").innerHTML ="<img src='cellbit-no-way.gif'>";   
+            break
+            case 67:
+            var ids = ["um", "dois", "tres", "quatro", "cinco", "seis"];
+  
+             for (var i = 0; i < ids.length; i++) {
+            document.getElementById(ids[i]).innerHTML = "<img src='67.gif'>";
+             }
+             case 66:
+            var ids = ["um", "dois", "tres", "quatro", "cinco", "seis"];
+  
+             for (var i = 0; i < ids.length; i++) {
+            document.getElementById(ids[i]).innerHTML = "<img src='jolyne66.gif'>";
+             }
+              case 10:
+            var ids = ["um", "dois", "tres", "quatro", "cinco", "seis"];
+  
+             for (var i = 0; i < ids.length; i++) {
+            document.getElementById(ids[i]).innerHTML = "<img src='frieren.gif'>";
+             }
+break;
+
+            default:
+                alert("Errou!!")
+            
+        }
+        }
+           
+    </script>
+    <style>
+        body{
+            background-color: #c04b82;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            font-family: "Honk", system-ui;
+            font-weight: 400;
+            font-style: normal;
+            font-variation-settings:
+            "MORF" 15,
+            "SHLN" 50;
+            font-optical-sizing: auto;
+        }
+        h1{
+            margin-top: 20px;
+            font-size: 100px;
+            font-family: "Honk", system-ui;
+            font-weight: 400;
+            font-style: normal;
+            font-variation-settings:
+            "MORF" 15,
+            "SHLN" 50;
+            font-optical-sizing: auto;
+        }
+        h2{
+            font-size: 40px;
+        }
+        table{
+            background-color: rgb(16, 96, 165);    
+            margin-top: 1px;
+            border: 3px solid;
+            border-radius: 20px;
+            padding: 10px;
+        }
+        td{
+            background-color: rgb(141, 184, 221);
+            text-align: center;
+            width: 250px;
+            height: 150px;
+            border: 2px solid; 
+            border-radius: 6px;
+            font-size: 40px;
+            margin: 10px;
+        }
+
+        button{
+            background-color: rgb(245, 73, 5);
+            color: aliceblue;
+            width: 280px;
+            height: 80px;
+            border-radius: 10px;
+            border: solid 1px rgb(177, 82, 5);
+            font-family: "Honk", system-ui;
+            font-weight: 400;
+            font-style: normal;
+            font-variation-settings:
+            "MORF" 15,
+            "SHLN" 50;
+            font-optical-sizing: auto;
+            font-size: 30px;
+            margin-right: 6px;
+            margin-left: 6px;
+        }
+        button:hover{
+            background-color: rgb(226, 61, 11);
+            box-shadow: 5px 5px 10px rgb(131, 66, 13);
+            
+        }
+        img{
+            width: 170px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Tabela Insana </h1>
+
+    <table >
+        
+        <tr><td style="background-color: rgb(124, 212, 212);" colspan="3"><h2>Escolha um numero</h2></td></tr>
+        <tr><td id="um">1</td><td id="dois">2</td><td id="tres">3</td></tr>
+        <tr><td id="quatro">4</td><td id="cinco">5</td><td id="seis">6</td></tr>
+        <tr><td style="background-color: rgb(124, 212, 212);" colspan="3"><button onclick="numeros()">Clique Aqui para escolher!</button><button onclick="window.location.reload()">Clique Aqui para resetar</button></td></tr>
+    </table>
+    
+</body>
+</html> 
